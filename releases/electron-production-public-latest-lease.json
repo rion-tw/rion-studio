@@ -11,17 +11,17 @@
   },
   "kind": "rion-electron-production-public-latest-lease",
   "leaseId": "737e1516-1d04-44c0-87df-9159dcb38f33",
-  "previousEventSha256": "dbb9dcbbc62ca490a9a061363d96c3fd89f84e5ba05288bf09ee9f17b059e9e3",
+  "previousEventSha256": "a325ad8c12c8592b67aa2680508586b028008ce5681b1b6ca9aa0998aeb5577a",
   "purpose": "electron-v23-publication",
-  "recordedAt": "2026-12-06T07:56:22Z",
-  "revision": 33,
+  "recordedAt": "2026-12-06T07:56:36Z",
+  "revision": 34,
   "schemaVersion": 1,
   "source": {
     "runtime": "electron-v23",
     "stateSha256": "493283d0e40aace35a202c044b9fa9ea0e003c2213af19e8c760136d73a78cc6",
     "version": "9.5.3"
   },
-  "status": "held",
+  "status": "released",
   "target": {
     "runtime": "electron-v23",
     "stateSha256": "cfa8c330577d40b4f80c7989e80bec5b090a8f64397ee02b46c87422189e9042",
