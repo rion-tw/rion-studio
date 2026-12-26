@@ -1,32 +1,32 @@
 {
-  "acquiredAt": "2026-12-25T21:34:28Z",
-  "acquiredFromEventSha256": "a0a22267131b00aa640fcb6e0339d996e3718594369b57d4118a04e6b7494631",
-  "generation": 18,
+  "acquiredAt": "2026-12-26T00:32:45Z",
+  "acquiredFromEventSha256": "b0363aa4cba250d1522a480b46b690bd7031e862a3fbf293ed844df28b14901e",
+  "generation": 19,
   "holder": {
-    "headSha": "b5c52befa93d2d7f7d5ab419d7245f14a9eabbd1",
+    "headSha": "24e5f0079a8217fce5b3ea305e1331cfcefb1bf6",
     "repository": "rion-tw/rion-studio-source",
     "runAttempt": 1,
-    "runId": "51850874759",
+    "runId": "51870888137",
     "workflow": ".github/workflows/publish-public-release.yml"
   },
   "kind": "rion-electron-production-public-latest-lease",
-  "leaseId": "5b84bbb9-3433-47a4-89c5-eee60a159155",
-  "previousEventSha256": "8a608b4961b1714ba8b98ba18f8a9848250573e2896ed30d315b36677e45b6c5",
+  "leaseId": "3e6853e4-4bc4-4999-8efb-cd2abcd8230a",
+  "previousEventSha256": "b0363aa4cba250d1522a480b46b690bd7031e862a3fbf293ed844df28b14901e",
   "purpose": "electron-v23-publication",
-  "recordedAt": "2026-12-25T21:34:37Z",
-  "revision": 36,
+  "recordedAt": "2026-12-26T00:32:45Z",
+  "revision": 37,
   "schemaVersion": 1,
   "source": {
-    "runtime": "electron-v23",
-    "stateSha256": "cfa8c330577d40b4f80c7989e80bec5b090a8f64397ee02b46c87422189e9042",
-    "version": "9.5.4"
-  },
-  "status": "released",
-  "target": {
     "runtime": "electron-v23",
     "stateSha256": "4d219dabb008c8c32bb1e1e4137b7e3a697b179ccbd7f798c83603481cd66057",
     "version": "10.0.0"
   },
-  "transactionId": "73b568c8-8a2b-4ba3-8681-5bd8ff3557cd",
-  "vacantGeneration": 17
+  "status": "held",
+  "target": {
+    "runtime": "electron-v23",
+    "stateSha256": "0c28b75069c9b2a956a509598715850650a9b6c11a607b8b3c21ae0bc0ad492e",
+    "version": "10.0.1"
+  },
+  "transactionId": "c9bb8f41-fe29-4419-8cec-c34f06251c48",
+  "vacantGeneration": 18
 }
